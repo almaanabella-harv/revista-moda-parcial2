@@ -1,0 +1,1 @@
+# revista-moda-parcial2
